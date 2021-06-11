@@ -36,16 +36,16 @@ You have both options government as well as the private sector for designing and
 With expertise in the field of automation, you can also become a scientist who invents and contribute to the enhancement and further exploration in the field.
 You can also select to be a professor at the top institutes like IITs, IIITs, and NITs, where you can guide the young brains of the nation in the field of advanced robotics and automation.
 ## Top Recruiting Companies/ Agencies/ Organizations for Robotics Professional:
-| Sr. No. |Name of the Recruiter |
----|---
-| 1. | Indian Space Research Organisation (ISRO) |
-| 2. | Defence Research and Development Organization (DRDO) |
-| 3. | Bhabha Atomic Research Centre (BARC) |
-| 4. | Bharat Heavy Electricals Limited (BHEL) |
-| 5. | Indian Institute of Technology (IITs) |
-| 6. | Precision Automation & Robotics India Ltd. (PARI) |
-| 7. | KUKA Robotics (India) Private Limited (KUKA) |
-| 8. | ABB Robotics (India) Private Limited (ABB) |
+| Sr. No. |Name of the Recruiter | Abbreviation |
+---|--- |---
+| 1. | Indian Space Research Organisation | (ISRO) |
+| 2. | Defence Research and Development Organization | (DRDO) |
+| 3. | Bhabha Atomic Research Centre | (BARC) |
+| 4. | Bharat Heavy Electricals Limited | (BHEL) |
+| 5. | Indian Institute of Technology | (IITs) |
+| 6. | Precision Automation & Robotics India Ltd. | (PARI) |
+| 7. | KUKA Robotics (India) Private Limited | (KUKA) |
+| 8. | ABB Robotics (India) Private Limited | (ABB) |
       
 # Tips for the Students:
 All universities offer a respective elective in higher grades of the engineering programs, where you can select the following subject as an option if you want to pursue a career in Robotics and Automation.
