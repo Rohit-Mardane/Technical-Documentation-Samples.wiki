@@ -1,12 +1,12 @@
 Table of Content
-1. [Introduction](Introduction)
-2. [What is Robotics?](What-is-Robotics?)
-3. [What Types of Roles are there for a Robotics Professional?](What-Types-of-Roles-are-there-for-a-Robotics-Professional?)
-4. [Robotics Programmer](Robotics-Programmer)
-5. [Robotics System Engineer](Robotics-System-Engineer)
-6. [Robot Design Engineer](Robot-Design-Engineer)
-7. [Which Sectors or Industries Prefer the Robotics Professionals?](Which-Sectors-or-Industries-Prefer-the-Robotics-Professionals?)
-8. [Tips for the Students](Tips-for-the-Students)
+1. [Introduction](#Introduction)
+2. [What is Robotics?](#What-is-Robotics?)
+3. [What Types of Roles are there for a Robotics Professional?](#What-Types-of-Roles-are-there-for-a-Robotics-Professional?)
+4. [Robotics Programmer](##Robotics-Programmer)
+5. [Robotics System Engineer](##Robotics-System-Engineer)
+6. [Robot Design Engineer](##Robot-Design-Engineer)
+7. [Which Sectors or Industries Prefer the Robotics Professionals?](#Which-Sectors-or-Industries-Prefer-the-Robotics-Professionals?)
+8. [Tips for the Students](##Tips-for-the-Students)
 
 
 # Introduction
