@@ -89,4 +89,4 @@ Click for more interesting video:
       </a>
 </div>
 
-For more details on - how to start a career in Robotics and Industrial Automation contact [rohitmarane@gmail.com](mailtorohitmardane@gmail.com)
+For more details on - how to start a career in Robotics and Industrial Automation contact [rohitmardane@gmail.com](mailtorohitmardane@gmail.com)
