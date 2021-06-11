@@ -14,7 +14,7 @@ Fast-forwarding to our main theme, robotics provides ample opportunities to plac
 Now, if you are firm that you would like to start a career in robotics, then you must need the requisites such as the fundamental understanding of mechanical engineering, kinematics, and dynamics; electrical and electronics engineering; control systems, mechatronics, and software engineering.
 
 # What Types of Roles are there for a Robotics Professional?
-## Robotics Programmer: 
+## Robotics Programmer 
 A Robotics Programmer is a professional who programs the moment of the robot in the production environment, equipped with the relevant end-effector as per the task. The Robotics Programmer uses a teach pendant or computer appended with the robot to program it for the assigned task and is also responsible for monitoring the production of a robot.
 ### How to become one?
 After the diploma or graduation, you can choose any of the numerous training centers available in the market that provides certification in Robot Programming. Make sure to select an appropriate training center with an authorized affiliation. CNC programming also one of the requisites, which can help you learn robot programming quickly, even though Robot and CNC instruction styles are different. 
@@ -24,7 +24,7 @@ Robotics System Engineers are professionals who use Computer-Aided Design and Co
 ### How to become one?
 After the diploma or graduation, the software training in the robot simulation software such as Robotmaster or SIEMENS’ Tecnomatix software or FANUC ROBOGUIDE Simulation Software or any other, etc., can help attract better opportunities and will also navigate your career in a better direction. Make sure to take a bit of professional advice before selecting the simulation software, as the preferences of this software greatly vary with regions and industries.
 
-## Robot Design Engineer: 
+## Robot Design Engineer
 Robot Design Engineers are the professionals who use the designing software and tools to design the different aspects of a robotic system. They are also responsible for designing the specifications of the system as per the process and requirements. This profile is not an easy catch to go with, this will demand very high qualifications and an understanding of the robotics system.
 ### How to become one?
 After the diploma or graduation, this would require higher studies in robot design, kinematics, and dynamics, followed by studies of control systems such as PLC, SCADA, and embedded systems. The programming languages such as C++, Python, Java also needed when designing the Robotic system for a task.
@@ -38,16 +38,16 @@ You can also select to be a professor at the top institutes like IITs, IIITs, an
 ## Top Recruiting Companies/ Agencies/ Organizations for Robotics Professional:
 | Sr. No. |Name of the Recruiter | Abbreviation |
 ---|--- |---
-| 1. | Indian Space Research Organisation | (ISRO) |
-| 2. | Defence Research and Development Organization | (DRDO) |
-| 3. | Bhabha Atomic Research Centre | (BARC) |
-| 4. | Bharat Heavy Electricals Limited | (BHEL) |
-| 5. | Indian Institute of Technology | (IITs) |
-| 6. | Precision Automation & Robotics India Ltd. | (PARI) |
-| 7. | KUKA Robotics (India) Private Limited | (KUKA) |
-| 8. | ABB Robotics (India) Private Limited | (ABB) |
+| 1. | Indian Space Research Organisation | ISRO |
+| 2. | Defence Research and Development Organization | DRDO |
+| 3. | Bhabha Atomic Research Centre | BARC |
+| 4. | Bharat Heavy Electricals Limited | BHEL |
+| 5. | Indian Institute of Technology | IITs |
+| 6. | Precision Automation & Robotics India Ltd. | PARI |
+| 7. | KUKA Robotics (India) Private Limited | KUKA |
+| 8. | ABB Robotics (India) Private Limited | ABB |
       
-# Tips for the Students:
+# Tips for the Students
 All universities offer a respective elective in higher grades of the engineering programs, where you can select the following subject as an option if you want to pursue a career in Robotics and Automation.
 * Automation, CNC Machines, and Robotics
 * Mechatronics and Modern Control
@@ -55,5 +55,5 @@ All universities offer a respective elective in higher grades of the engineering
 * CAD/CAM Laboratory
 * Artificial Intelligence
 * Machine Learning, etc.
-## Other than Industrial Robotics:
+## Other than Industrial Robotics
 There is no limitation to the field of Robotics, as it is an amalgamation of all the cutting-edge technologies. By associating with robotics, you can start an adventure in a completely new multiverse that is Beyond your imagination.
