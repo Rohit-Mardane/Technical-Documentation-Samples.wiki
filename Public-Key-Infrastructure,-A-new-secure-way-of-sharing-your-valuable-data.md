@@ -4,7 +4,7 @@ With advancing digitalization, information-sharing platforms are becoming more v
 
 # The Big Question
 
-Now, this begs a question to a common digital platform user, "if there is any concrete solution for protecting against this mistrust, by virtue of which you can share or open your data without worrying.
+Now, this begs a question to a common digital platform user, "if there is any concrete solution for protecting against this mistrust, by virtue of which you can share or open your data without worrying."
 
 # The Potential Answer
 
