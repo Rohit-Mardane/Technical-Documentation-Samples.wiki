@@ -80,9 +80,13 @@ All universities offer a respective elective in higher grades of the engineering
 * Artificial Intelligence
 * Machine Learning, etc.
 ## Other than Industrial Robotics
-
-![Frictional Humanoid](https://github.com/Rohit-Mardane/Technical-Documentation-Samples/blob/gh-pages/F7.png)
-
 There is no limitation to the field of Robotics, as it is an amalgamation of all the cutting-edge technologies. By associating with robotics, you can start an adventure in a completely new multiverse that is Beyond your imagination.
+
+Click for more interesting video: 
+<div align="left">
+      <a href="https://www.youtube.com/watch?v=xVVwYmRxaMg">
+         <img src="https://github.com/Rohit-Mardane/Technical-Documentation-Samples/blob/gh-pages/F7.png">
+      </a>
+</div>
 
 For more details on - how to start a career in Robotics and Industrial Automation contact [rohitmarane@gmail.com](mailtorohitmardane@gmail.com)
