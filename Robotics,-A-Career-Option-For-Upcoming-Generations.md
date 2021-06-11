@@ -1,12 +1,10 @@
 Table of Content
 1. [Introduction](#Introduction)
-2. [What is Robotics?](#What-is-Robotics?)
-3. [What Types of Roles are there for a Robotics Professional?](#What-Types-of-Roles-are-there-for-a-Robotics-Professional?)
-4. [Robotics Programmer](##Robotics-Programmer)
-5. [Robotics System Engineer](##Robotics-System-Engineer)
-6. [Robot Design Engineer](##Robot-Design-Engineer)
-7. [Which Sectors or Industries Prefer the Robotics Professionals?](#Which-Sectors-or-Industries-Prefer-the-Robotics-Professionals?)
-8. [Tips for the Students](##Tips-for-the-Students)
+2. [What is Robotics](#What-is-Robotics)
+3. [What Types of Roles are there for a Robotics Professional](#What-Types-of-Roles-are-there-for-a-Robotics-Professional)
+4. [Which Sectors or Industries Prefer the Robotics Professionals](#Which-Sectors-or-Industries-Prefer-the-Robotics-Professionals)
+5. [Tips for the Students](#Tips-for-the-Students)
+
 
 
 # Introduction
@@ -19,7 +17,7 @@ Autonomous machines have a great influence on me right from childhood, and the f
 However, if you browse online today with the keywords like robotics and automation, you will come up with at least 50 job opportunities. 
 So, let's quickly get familiar with the field, and how you can grab the infinite opportunities in this ever-advancing stream of Robotics and Automation.
 
-# What is Robotics?
+# What is Robotics
 According to Wikipedia, Robotics is an interdisciplinary research area at the interface of computer science and engineering. It involves the design, construction, operation, and use of robots. The goal of robotics is to design intelligent machines that can help and assist humans in their day-to-day lives and keep everyone safe. Robotics draws on the achievement of information engineering, computer engineering, mechanical engineering, electronic engineering, and others. And various other online sources can help you to enrich your understanding of robotics.
 
 ![CAD/ CAM Interfacing Example](https://github.com/Rohit-Mardane/Technical-Documentation-Samples/blob/gh-pages/F2.png)
@@ -27,7 +25,8 @@ According to Wikipedia, Robotics is an interdisciplinary research area at the in
 Fast-forwarding to our main theme, robotics provides ample opportunities to place you in some of the best organizations in India and abroad. From manufacturing units to the medical, military, and automotive industries, there are tremendous opportunities for robotics engineers in the future.
 Now, if you are firm that you would like to start a career in robotics, then you must need the requisites such as the fundamental understanding of mechanical engineering, kinematics, and dynamics; electrical and electronics engineering; control systems, mechatronics, and software engineering.
 
-# What Types of Roles are there for a Robotics Professional?
+# What Types of Roles are there for a Robotics Professional
+
 ## Robotics Programmer 
 ![Teach Pendant Programming](https://github.com/Rohit-Mardane/Technical-Documentation-Samples/blob/gh-pages/F3.png)
 
@@ -52,7 +51,7 @@ After the diploma or graduation, this would require higher studies in robot desi
 There are many national and international institutes that are offering great programs and courses in the field of Robotics with on-campus placement depending on your performance and grades.
 A further addition to the list you can become an Automated Product Design Engineer, Robotics Test Engineer and Robot Trainer or Instructor and many more.
 
-# Which Sectors or Industries Prefer the Robotics Professionals?
+# Which Sectors or Industries Prefer the Robotics Professionals
 
 ![Top Recruiters ](https://github.com/Rohit-Mardane/Technical-Documentation-Samples/blob/gh-pages/F6.PNG)
 
@@ -82,7 +81,7 @@ All universities offer a respective elective in higher grades of the engineering
 ## Other than Industrial Robotics
 There is no limitation to the field of Robotics, as it is an amalgamation of all the cutting-edge technologies. By associating with robotics, you can start an adventure in a completely new multiverse that is Beyond your imagination.
 
-Click for more interesting video: 
+Click the image for more interesting insight video: 
 <div align="left">
       <a href="https://www.youtube.com/watch?v=xVVwYmRxaMg">
          <img src="https://github.com/Rohit-Mardane/Technical-Documentation-Samples/blob/gh-pages/F7.png">
