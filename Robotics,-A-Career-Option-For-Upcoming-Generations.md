@@ -1,4 +1,4 @@
-Table of Content
+## Table of Content
 1. [Introduction](#Introduction)
 2. [What is Robotics](#What-is-Robotics)
 3. [What Types of Roles are there for a Robotics Professional](#What-Types-of-Roles-are-there-for-a-Robotics-Professional)
