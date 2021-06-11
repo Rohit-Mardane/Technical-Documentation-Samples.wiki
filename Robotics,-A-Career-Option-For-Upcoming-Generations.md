@@ -36,23 +36,24 @@ You have both options government as well as the private sector for designing and
 With expertise in the field of automation, you can also become a scientist who invents and contribute to the enhancement and further exploration in the field.
 You can also select to be a professor at the top institutes like IITs, IIITs, and NITs, where you can guide the young brains of the nation in the field of advanced robotics and automation.
 ## Top Recruiting Companies/ Agencies/ Organizations for Robotics Professional:
-
-|column 1|    
- Indian Space Research Organisation (ISRO)
-•       Defence Research and Development Organization (DRDO)
-•       Bhabha Atomic Research Centre (BARC)
-•       Bharat Heavy Electricals Limited (BHEL)
-•       Indian Institute of Technology (IITs)
-•       Precision Automation & Robotics India Ltd. (PARI)
-•       KUKA Robotics (India) Private Limited (KUKA)
-•       ABB Robotics (India) Private Limited (ABB)
-Tips for the Students:
+| Sr. No. |Name of the Recruiter |
+---|---
+| 1. | Indian Space Research Organisation (ISRO) |
+| 2. | Defence Research and Development Organization (DRDO) |
+| 3. | Bhabha Atomic Research Centre (BARC) |
+| 4. | Bharat Heavy Electricals Limited (BHEL) |
+| 5. | Indian Institute of Technology (IITs) |
+| 6. | Precision Automation & Robotics India Ltd. (PARI) |
+| 7. | KUKA Robotics (India) Private Limited (KUKA) |
+| 8. | ABB Robotics (India) Private Limited (ABB) |
+      
+# Tips for the Students:
 All universities offer a respective elective in higher grades of the engineering programs, where you can select the following subject as an option if you want to pursue a career in Robotics and Automation.
-•       Automation, CNC Machines, and Robotics
-•       Mechatronics and Modern Control
-•       Advanced Manufacturing Technology
-•       CAD/CAM Laboratory
-•       Artificial Intelligence
-•       Machine Learning, etc.
-Other than Industrial Robotics:
+* Automation, CNC Machines, and Robotics
+* Mechatronics and Modern Control
+* Advanced Manufacturing Technology
+* CAD/CAM Laboratory
+* Artificial Intelligence
+* Machine Learning, etc.
+## Other than Industrial Robotics:
 There is no limitation to the field of Robotics, as it is an amalgamation of all the cutting-edge technologies. By associating with robotics, you can start an adventure in a completely new multiverse that is Beyond your imagination.
