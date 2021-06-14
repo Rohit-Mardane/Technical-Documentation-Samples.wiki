@@ -11,7 +11,7 @@ Basically, the application helps in positioning the attachment (with a target ob
 The automated attachment needs to be configurated with the application to successfully drill the hole on the object mounted on the attachment. Once it is configured, the application will be ready to pull the CAD image and mark the location that needs to be drilled.
 
 ## Prerequisite
-Before configuration, ensure the application is installed in the laptop or computer and the USB port is assigned to the TTL connector.
+Before configuration, ensure the application is installed on the laptop or computer and the USB port is assigned to the TTL connector.
 
 ## Procedure
 
@@ -23,4 +23,7 @@ Configuration of the attachment to the application is simple, follow the steps b
 4. Wait until 'Processing' will convert to 'Ready' (max. one-minute delay).
 
 As a result, the automated attachment has been configured successfully with the Coordinator Extraction Application, the TTL connector indicator will turn from red to green, and the application is ready to load the CAD Image.
+
+# Related Information
+
 
