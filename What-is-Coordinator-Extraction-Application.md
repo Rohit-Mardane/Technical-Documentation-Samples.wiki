@@ -27,4 +27,4 @@ As a result, the automated attachment has been configured successfully with the 
 
 ## Related Information
 
-[Details of automated attachment for positioning bed of drilling machine.](https://github.com/Rohit-Mardane/Technical-Documentation-Samples/blob/gh-pages/DESIGN___FABRICATION_OF_AUTOMATED_ATTACHMENT_FOR_POSITIONING_BED_OF_DRILLING_MACHINE_WITH_RESPECT_TO_CAD_MODEL_ijariie2773%20(2).pdf)
+See also, [Details of automated attachment for positioning bed of drilling machine.](https://github.com/Rohit-Mardane/Technical-Documentation-Samples/blob/gh-pages/DESIGN___FABRICATION_OF_AUTOMATED_ATTACHMENT_FOR_POSITIONING_BED_OF_DRILLING_MACHINE_WITH_RESPECT_TO_CAD_MODEL_ijariie2773%20(2).pdf)
