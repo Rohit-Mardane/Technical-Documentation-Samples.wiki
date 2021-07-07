@@ -1,6 +1,6 @@
 ## Coordinator Extraction Application
 This is an application to extract coordinates for an automatic drilling machine.
-![Coordinator Extraction Application](https://github.com/Rohit-Mardane/Technical-Documentation-Samples/blob/gh-pages/PPT02.png)
+
 ### Detailed Overview
 Basically, the application helps in positioning the attachment (with a target object) of the automatic drilling machine to drill a hole at the location selected on the screen. It uses TTL logic for commissioning extraction.
 ### Example
