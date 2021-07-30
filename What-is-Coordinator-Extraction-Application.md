@@ -4,15 +4,15 @@ This is an application to extract coordinates for an automatic drilling machine.
 ### Detailed Overview
 Basically, the application helps in positioning the attachment (with a target object) of the automatic drilling machine to drill a hole at the location selected on the screen. It uses TTL logic for commissioning extraction.
 ### Example
-"It is a CAD/CAE application, where user can directly drill a hole on the actual object by simply clicking on the CAD model displayed on the screen in the Coordinate Extraction Application.
-|This could provide user understanding of [how to extract coordinate](https://www.geeksforgeeks.org/displaying-the-coordinates-of-the-points-clicked-on-the-image-using-python-opencv/) on the screen|
+"It is a CAD/CAE application, where you can directly drill a hole on the actual object by simply clicking on the CAD model displayed on the screen in the Coordinate Extraction Application.
+|This provides you the understanding of [how to extract coordinate](https://www.geeksforgeeks.org/displaying-the-coordinates-of-the-points-clicked-on-the-image-using-python-opencv/) on the screen|
 ---|
 
 ## How to configure the automated attachment with the Coordinator Extraction Application
 The automated attachment needs to be configurated with the application to successfully drill the hole on the object mounted on the attachment. Once it is configured, the application will be ready to pull the CAD image and mark the location that needs to be drilled.
 
 ## Prerequisite
-Before configuration, ensure the application is installed on the laptop or computer and the USB port is assigned to the TTL connector.
+Before configuration, ensure that the application is installed on the laptop or computer and the USB port is assigned to the TTL connector.
 
 ## Procedure
 
