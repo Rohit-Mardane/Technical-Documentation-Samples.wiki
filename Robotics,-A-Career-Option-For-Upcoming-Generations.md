@@ -1,7 +1,7 @@
 ## Table of Content
 1. [Introduction](#Introduction)
 2. [What is Robotics](#What-is-Robotics)
-3. [What Types of Roles are there for a Robotics Professional](#What-Types-of-Roles-are-there-for-a-Robotics-Professional)
+3. [What Types of Role are there for a Robotics Professional](#What-Types-of-Roles-are-there-for-a-Robotics-Professional)
 4. [Which Sectors or Industries Prefer the Robotics Professionals](#Which-Sectors-or-Industries-Prefer-the-Robotics-Professionals)
 5. [Tips for the Students](#Tips-for-the-Students)
 
@@ -9,10 +9,10 @@
 # Introduction
 ![Industrial Assembly Line](https://github.com/Rohit-Mardane/Technical-Documentation-Samples/blob/gh-pages/F1.png)
 
-The examples of advanced engineering and technology are commonplace these days, and everyone is well versed with the fact that how they have changed the world. This paradigm shift in the market has also allowed students to choose careers, which were used to be science-fiction at one time. In continuing so, emerging technologies also promise a sustainable upliftment of the ingenious students who have selected engineering or relevant streams as their career path. While selecting a career path, fictional characters like Terminator, Wall-E, Astro Boy, and VIKI are also among the greatest other inspiration that allure most creative minds to engineering & technology. 
+The examples of advanced engineering and technology are commonplace these days, and everyone is well versed with the fact that how they have changed the world. This paradigm shift in the market has also allowed students to choose careers, which were used to be science-fiction at one time. In continuing so, emerging technologies also promise a sustainable upliftment of the ingenious students who have selected engineering or relevant streams as their career path. While selecting a career path, fictional characters like Terminator, Wall-E, Astro Boy, and VIKI are also among the greatest other inspiration that allure most creative minds to engineering and technology. 
 Now, with the advent of Industry 4.0, students can break the monotonous nature of job options, by selecting the career that fascinates them, Robotics! Moreover, now there are numerous opportunities available to learn, train, and work as a robotics professional in comparison to the situation of robotics industries a decade ago.
 
-However, if you browse online today with the keywords like robotics and automation, you will come up with at least 50 job opportunities. 
+However, if you browse online today with the keywords like robotics and automation, you will come across at least 50 job opportunities. 
 So, let's quickly get familiar with the field, and how you can grab the infinite opportunities in this ever-advancing stream of Robotics and Automation.
 
 # What is Robotics
@@ -20,10 +20,10 @@ According to Wikipedia, Robotics is an interdisciplinary research area at the in
 
 ![CAD/ CAM Interfacing Example](https://github.com/Rohit-Mardane/Technical-Documentation-Samples/blob/gh-pages/F2.png)
 
-Fast-forwarding to our main theme, robotics provides ample opportunities to place you in some of the best organizations in India and abroad. From manufacturing units to the medical, military, and automotive industries, there are tremendous opportunities for robotics engineers in the future.
-Now, if you are firm that you would like to start a career in robotics, then you must need the requisites such as the fundamental understanding of mechanical engineering, kinematics, and dynamics; electrical and electronics engineering; control systems, mechatronics, and software engineering.
+Fast-forwarding to our main theme, robotics provides ample opportunities to place you in some of the best organizations in India and abroad. From manufacturing units to the healthcare, defense, and automotive industries, there are tremendous opportunities for robotics engineers in the future.
+Now, if you are firm that you would like to start a career in robotics, then you need the requisites such as the fundamental understanding of mechanical engineering, kinematics, and dynamics; electrical and electronics engineering; control systems, mechatronics, and software engineering.
 
-# What Types of Roles are there for a Robotics Professional
+# What Types of Role are there for a Robotics Professional
 
 ## Robotics Programmer 
 ![Teach Pendant Programming](https://github.com/Rohit-Mardane/Technical-Documentation-Samples/blob/gh-pages/F3.png)
