@@ -1,7 +1,7 @@
 ## Table of Content
 1. [Introduction](#Introduction)
 2. [What is Robotics](#What-is-Robotics)
-3. [What Types of Role are there for a Robotics Professional](#What-Types-of-Roles-are-there-for-a-Robotics-Professional)
+3. [What Types of Role are there for a Robotics Professional](#What-Types-of-Role-are-there-for-a-Robotics-Professional)
 4. [Which Sectors or Industries Prefer the Robotics Professionals](#Which-Sectors-or-Industries-Prefer-the-Robotics-Professionals)
 5. [Tips for the Students](#Tips-for-the-Students)
 
@@ -25,29 +25,28 @@ Now, if you are firm that you would like to start a career in robotics, then you
 
 # What Types of Role are there for a Robotics Professional
 
-## Robotics Programmer 
+## Robot Programmer 
 ![Teach Pendant Programming](https://github.com/Rohit-Mardane/Technical-Documentation-Samples/blob/gh-pages/F3.png)
 
-A Robotics Programmer is a professional who programs the moment of the robot in the production environment, equipped with the relevant end-effector as per the task. The Robotics Programmer uses a teach pendant or computer appended with the robot to program it for the assigned task and is also responsible for monitoring the production of a robot.
-### How to become one?
-After the diploma or graduation, you can choose any of the numerous training centers available in the market that provides certification in Robot Programming. Make sure to select an appropriate training center with an authorized affiliation. CNC programming also one of the requisites, which can help you learn robot programming quickly, even though Robot and CNC instruction styles are different. 
+A Robot Programmer is a professional who programs the moment of the robot that is equipped with the relevant end-effector as per the task in the production environment. The Robot Programmer uses a teach pendant or computer appended with the robot to program it for the assigned task and is also responsible for monitoring the production of a robot.
+### How to become a robot programmer?
+After the diploma or graduation, you can choose any of the numerous training centers available in the market that provides certification in Robot Programming. Make sure to select an appropriate training center with an authorized affiliation. CNC programming is also one of the requisites, which can help you learn robot programming quickly, even though Robot and CNC instruction styles are different. 
 
 ## Robotics System Engineer
-Robotics System Engineers are professionals who use Computer-Aided Design and Computer-Aided Manufacturing to design and develop robotic systems. They are also responsible for making sure that the system is safe and economical. 
+Robotics System Engineers are professionals who use Computer-Aided Design and Computer-Aided Manufacturing to design and develop robotic systems. They are also responsible for ensuring that the system is safe and economical. 
 ![Cell Layout Simulation](https://github.com/Rohit-Mardane/Technical-Documentation-Samples/blob/gh-pages/F4.png)
 
-### How to become one?
-After the diploma or graduation, the software training in the robot simulation software such as Robotmaster or SIEMENS’ Tecnomatix software or FANUC ROBOGUIDE Simulation Software or any other, etc., can help attract better opportunities and will also navigate your career in a better direction. Make sure to take a bit of professional advice before selecting the simulation software, as the preferences of this software greatly vary with regions and industries.
+### How to become a robotics system engineer
+After the diploma or graduation, the software training in the robot simulation software such as Robotmaster or SIEMENS’ Tecnomatix software or FANUC ROBOGUIDE Simulation Software or any other, etc., can help attract better opportunities and it will also navigate your career in a better direction. Make sure to take a bit of professional advice before selecting the simulation software, as the preferences of this software greatly vary with the geographical regions and industries.
 
 ## Robot Design Engineer
 Robot Design Engineers are the professionals who use the designing software and tools to design the different aspects of a robotic system. They are also responsible for designing the specifications of the system as per the process and requirements. This profile is not an easy catch to go with, this will demand very high qualifications and an understanding of the robotics system.
 
 ![Concept Creation](https://github.com/Rohit-Mardane/Technical-Documentation-Samples/blob/gh-pages/F5.png)
 
-### How to become one?
-After the diploma or graduation, this would require higher studies in robot design, kinematics, and dynamics, followed by studies of control systems such as PLC, SCADA, and embedded systems. The programming languages such as C++, Python, Java also needed when designing the Robotic system for a task.
-There are many national and international institutes that are offering great programs and courses in the field of Robotics with on-campus placement depending on your performance and grades.
-A further addition to the list you can become an Automated Product Design Engineer, Robotics Test Engineer and Robot Trainer or Instructor and many more.
+### How to become a robot design engineer?
+After the diploma or graduation, this would require higher studies in robot design, kinematics, and dynamics, followed by studies of control systems such as PLC, SCADA, and embedded systems. The programming languages such as C++, Python, Java are also needed when designing the Robotic system for a task. There are many national and international institutes that are offering great programs and courses in the field of Robotics with on-campus placement depending on your performance and grades.
+A further addition to the list, you can become an Automated Product Design Engineer, Robotics Test Engineer, and Robot Trainer, or Instructor, and many more.
 
 # Which Sectors or Industries Prefer the Robotics Professionals
 
