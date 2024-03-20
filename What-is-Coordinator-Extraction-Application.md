@@ -20,7 +20,7 @@ Configuring the attachment to the application is simple. Follow the steps below 
 2. Open the Coordinator Extraction Application.
 3. Check if the output console of the interface shows 'Processing'.
 4. Wait until 'Processing' converts to 'Ready' (max. one-minute delay).
-As a result, the automated attachment has been successfully configured with the Coordinator Extraction Application. The TTL connector indicator will change from red to green, indicating that the application is ready to load the CAD Image.
+<p>As a result, the automated attachment has been successfully configured with the Coordinator Extraction Application. The TTL connector indicator will change from red to green, indicating that the application is ready to load the CAD Image.<p>
 
 ## For More Related Information
 See [details of automated attachment for positioning the bed of a drilling machine](https://github.com/Rohit-Mardane/Technical-Documentation-Samples/blob/gh-pages/DESIGN___FABRICATION_OF_AUTOMATED_ATTACHMENT_FOR_POSITIONING_BED_OF_DRILLING_MACHINE_WITH_RESPECT_TO_CAD_MODEL_ijariie2773%20(2).pdf).
