@@ -1,30 +1,51 @@
 ## Coordinator Extraction Application
-This is an application to extract coordinates for an automatic drilling machine.
+This application extracts coordinates for an automatic drilling machine.
 
 ### Detailed Overview
-Basically, the application helps in positioning the attachment (with a target object) of the automatic drilling machine to drill a hole at the location selected on the screen. It uses Transistor-transistor Logic (TTL) for commissioning extraction.
+Essentially, this application assists in positioning the attachment of the automatic drilling machine to drill a hole at the selected location on the screen. It utilizes Transistor-transistor Logic (TTL) for commissioning extraction.
+
 ### Example
-"It is a Computer-Aided Design/Computer-Aided Engineering (for short CAD/CAE) application, where you can directly drill a hole on the actual object by simply clicking on the CAD model displayed on the screen in the Coordinate Extraction Application.
-|This provides you the understanding of [how to extract coordinate](https://www.geeksforgeeks.org/displaying-the-coordinates-of-the-points-clicked-on-the-image-using-python-opencv/) on the screen|
----|
+"It is a Computer-Aided Design/Computer-Aided Engineering (CAD/CAE) application, where you can directly drill a hole on the actual object by simply clicking on the CAD model displayed on the screen in the Coordinate Extraction Application. |This provides an understanding of [how to extract coordinates](https://www.geeksforgeeks.org/displaying-the-coordinates-of-the-points-clicked-on-the-image-using-python-opencv/) on the screen."|---|
 
-## How to configure the automated attachment with the Coordinator Extraction Application
-The automated attachment needs to be configurated with the application to successfully drill the hole on the object mounted on the attachment. Once it is configured, the application will be ready to load the CAD image and you can mark the point on the screen where drilling is required.
+## How to Configure the Automated Attachment with the Coordinator Extraction Application
+The automated attachment needs to be configured with the application to successfully drill the hole on the object mounted on the attachment. Once configured, the application will be ready to load the CAD image, and you can mark the point on the screen where drilling is required.
 
-## Pre-requisite
-Before configuration, ensure that the application is installed on the laptop or computer and the USB port is assigned to the TTL connector.
+## Prerequisite
+Before configuration, ensure that the application is installed on the laptop or computer, and the USB port is assigned to the TTL connector.
 
-## Procedure
+Procedure
+Configuring the attachment to the application is simple. Follow the steps below to configure your laptop or computer directly to the automated attachment:
 
-Configuration of the attachment to the application is simple, follow the steps below to configure your laptop or computer directly to the automated attachment
-
-1. Connect the TTL connector to the assigned USB port of the computer or laptop (red indicator will turn On).
+1. Connect the TTL connector to the assigned USB port of the computer or laptop (the red indicator will turn On).
 2. Open the Coordinator Extraction Application.
-3. Check if the Output console of the interface shows 'Processing'.
-4. Wait until 'Processing' will convert to 'Ready' (max. one-minute delay).
+3. Check if the output console of the interface shows 'Processing'.
+4. Wait until 'Processing' converts to 'Ready' (max. one-minute delay).
+As a result, the automated attachment has been successfully configured with the Coordinator Extraction Application. The TTL connector indicator will change from red to green, indicating that the application is ready to load the CAD Image.
 
-As a result, the automated attachment has been configured successfully with the Coordinator Extraction Application, the TTL connector indicator will turn from red to green, and the application is ready to load the CAD Image.
+## For More Related Information
+See [details of automated attachment for positioning the bed of a drilling machine](https://github.com/Rohit-Mardane/Technical-Documentation-Samples/blob/gh-pages/DESIGN___FABRICATION_OF_AUTOMATED_ATTACHMENT_FOR_POSITIONING_BED_OF_DRILLING_MACHINE_WITH_RESPECT_TO_CAD_MODEL_ijariie2773%20(2).pdf).
 
-## For more related information
 
-See, [details of automated attachment for positioning bed of drilling machine.](https://github.com/Rohit-Mardane/Technical-Documentation-Samples/blob/gh-pages/DESIGN___FABRICATION_OF_AUTOMATED_ATTACHMENT_FOR_POSITIONING_BED_OF_DRILLING_MACHINE_WITH_RESPECT_TO_CAD_MODEL_ijariie2773%20(2).pdf)
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
