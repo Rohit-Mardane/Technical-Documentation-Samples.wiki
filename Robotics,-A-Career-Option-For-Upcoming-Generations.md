@@ -29,14 +29,16 @@ If you are certain that you would like to start a career in robotics, you will n
 # What Types of Role are there for a Robotics Professional
 
 ## Robot Programmer 
+A Robot Programmer is a professional who programs the movement of robots equipped with the relevant end-effector for specific tasks in a production environment. The Robot Programmer uses a teach pendant or a computer connected to the robot to program it for the assigned tasks and is also responsible for monitoring the robot's performance during production.
+
 ![Teach Pendant Programming](https://github.com/Rohit-Mardane/Technical-Documentation-Samples/blob/gh-pages/F3.png)
 
-A Robot Programmer is a professional who programs the movement of robots equipped with the relevant end-effector for specific tasks in a production environment. The Robot Programmer uses a teach pendant or a computer connected to the robot to program it for the assigned tasks and is also responsible for monitoring the robot's performance during production.
 ### How to become a robot programmer?
 After the diploma or graduation, you can choose any of the numerous training centers available in the market that provides certification in Robot Programming. Make sure to select an appropriate training center with an authorized affiliation. CNC programming is also one of the requisites, which can help you learn robot programming quickly, even though Robot and CNC instruction styles are different. 
 
 ## Robotics System Engineer
 Robotics System Engineers are professionals who use Computer-Aided Design and Computer-Aided Manufacturing to design and develop robotic systems. They are also responsible for ensuring that the system is safe and economical. 
+
 ![Cell Layout Simulation](https://github.com/Rohit-Mardane/Technical-Documentation-Samples/blob/gh-pages/F4.png)
 
 ### How to become a robotics system engineer
