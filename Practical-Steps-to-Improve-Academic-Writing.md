@@ -42,6 +42,6 @@ Ultimately, the most important principle is continuous writing.
 In conclusion, I encourage students to adopt these practices to significantly enhance their academic writing capabilities that are valuable across disciplines. Implementing these strategies improves writers’ technical proficiency and develops the confidence to communicate complex ideas effectively. 
 For academic writers, the expected outcome is an impactful contribution to society, if not now, then definitely in the future. 
 
-`Consider Claude Shannon, a 21-year-old MIT graduate student, who in 1937 presented what became one of the most important master’s theses of all time. He explained how Boolean logic could be implemented electrically, which laid the foundation for logic gates and eventually the processors on which today’s AI generation is built. `
+**Consider Claude Shannon, a 21-year-old MIT graduate student, who in 1937 presented what became one of the most important master’s theses of all time. He explained how Boolean logic could be implemented electrically, which laid the foundation for logic gates and eventually the processors on which today’s AI generation is built.**
 
 Most importantly, while learning from others, it is better to develop one’s own thoughts and voice instead of resorting to plagiarism or insincere paraphrasing. 
