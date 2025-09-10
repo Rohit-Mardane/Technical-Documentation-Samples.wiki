@@ -27,15 +27,15 @@ For example, “_Critical thinking is an important process for developing analyt
  
 This idea can be expressed in many ways. However, here the point is not word choice but the ability to hold on to one thought at a time and capture it clearly in writing. So, this brings us to our Step 1, **_embracing regular writing practice_** helps writers to develop the clarity of thought, enabling them to express complex ideas comfortably. 
 
-Sharing work with peers or mentors, requesting feedback on strengths and areas for improvement, are among the most effective strategies for any writer. This practice fosters a mindset to view critique constructively as a learning opportunity rather than a setback. This forms our Step 2, **_sharing work and receiving feedback_**.
+Step 2 is **_sharing work and receiving feedback_** Sharing work with peers or mentors, requesting feedback on strengths and areas for improvement, are among the most effective strategies for any writer. This practice fosters a mindset to view critique constructively as a learning opportunity rather than a setback.
  
 Step 3 is **_defining clear goals and timelines_**, which is a crucial strategy for all writers, and an even greater obligation for academic writers. Clear goals include deciding on the length of content or the topics to be covered, which may vary depending on the requirements or audience. Further, setting a time limit inspires discipline and focus, helping writers maintain momentum and avoid delays. 
 
-Reading contributes significantly to writing development. Exposure to diverse texts with strong academic or literary foundations helps writers build awareness of sentence structure, vocabulary usage, and stylistic nuances. Analyzing exemplary works and understanding their techniques helps writers to adapt and develop their own style while maintaining originality. For academic writers, it is also important to adapt to the preferred writing style or guidelines of their institution. Therefore, Step 4 is **_reading and adapting to the expected writing style_**.
+Step 4 is **_reading and adapting to the expected writing style_**. Reading contributes significantly to writing development. Exposure to diverse texts with strong academic or literary foundations helps writers build awareness of sentence structure, vocabulary usage, and stylistic nuances. Analyzing exemplary works and understanding their techniques helps writers to adapt and develop their own style while maintaining originality. For academic writers, it is also important to adapt to the preferred writing style or guidelines of their institution. 
  
 Step 5 is **_creating a supportive environment for a positive impact_**. Connecting with a writing community, study group, or circle of peers provides motivation, constructive critique, and shared learning experiences. Thus, it gives writers all the necessary initial emotional help to start the writing journey. 
 
-Writing is a cognitive process that requires a calm mind to recall learning or experiences. Therefore, Step 6 is **_allowing space for reflection and independent thinking_**, which is vital for generating the ideas that shape impactful writing.
+Step 6 is **_allowing space for reflection and independent thinking_**, which is vital for generating the ideas that shape impactful writing. Writing is a cognitive process that requires a calm mind to recall learning or experiences. 
  
 Ultimately, the most important principle is continuous writing. 
 
