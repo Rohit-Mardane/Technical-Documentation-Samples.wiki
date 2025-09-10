@@ -25,19 +25,19 @@ To develop effective writing, students must first recognize the challenges they 
 Here is a simple exercise to identify this challenge. Choose a single idea, form it into a complete sentence, and write it down. 
 For example, “_Critical thinking is an important process for developing analytical ability._” In this example, the focus is on one clear thought, like the importance of critical thinking for strengthening analysis.
  
-This idea can be expressed in many ways. However, here the point is not word choice but the ability to hold on to one thought at a time and capture it clearly in writing. So, this brings us to our Step 1, **_embracing regular writing practice_** helps writers to develop the clarity of thought, enabling them to express complex ideas comfortably. 
+> This idea can be expressed in many ways. However, here the point is not word choice but the ability to hold on to one thought at a time and capture it clearly in writing. So, this brings us to our Step 1, **_embracing regular writing practice_** helps writers to develop the clarity of thought, enabling them to express complex ideas comfortably. 
 
-Step 2 is **_sharing work and receiving feedback_** Sharing work with peers or mentors, requesting feedback on strengths and areas for improvement, are among the most effective strategies for any writer. This practice fosters a mindset to view critique constructively as a learning opportunity rather than a setback.
- 
-Step 3 is **_defining clear goals and timelines_**, which is a crucial strategy for all writers, and an even greater obligation for academic writers. Clear goals include deciding on the length of content or the topics to be covered, which may vary depending on the requirements or audience. Further, setting a time limit inspires discipline and focus, helping writers maintain momentum and avoid delays. 
+> Step 2 is **_sharing work and receiving feedback_** Sharing work with peers or mentors, requesting feedback on strengths and areas for improvement, are among the most effective strategies for any writer. This practice fosters a mindset to view critique constructively as a learning opportunity rather than a setback.
+>  
+> Step 3 is **_defining clear goals and timelines_**, which is a crucial strategy for all writers, and an even greater obligation for academic writers. Clear goals include deciding on the length of content or the topics to be covered, which may vary depending on the requirements or audience. Further, setting a time limit inspires discipline and focus, helping writers maintain momentum and avoid delays. 
 
-Step 4 is **_reading and adapting to the expected writing style_**. Reading contributes significantly to writing development. Exposure to diverse texts with strong academic or literary foundations helps writers build awareness of sentence structure, vocabulary usage, and stylistic nuances. Analyzing exemplary works and understanding their techniques helps writers to adapt and develop their own style while maintaining originality. For academic writers, it is also important to adapt to the preferred writing style or guidelines of their institution. 
- 
-Step 5 is **_creating a supportive environment for a positive impact_**. Connecting with a writing community, study group, or circle of peers provides motivation, constructive critique, and shared learning experiences. Thus, it gives writers all the necessary initial emotional help to start the writing journey. 
+> Step 4 is **_reading and adapting to the expected writing style_**. Reading contributes significantly to writing development. Exposure to diverse texts with strong academic or literary foundations helps writers build awareness of sentence structure, vocabulary usage, and stylistic nuances. Analyzing exemplary works and understanding their techniques helps writers to adapt and develop their own style while maintaining originality. For academic writers, it is also important to adapt to the preferred writing style or guidelines of their institution. 
+>  
+> Step 5 is **_creating a supportive environment for a positive impact_**. Connecting with a writing community, study group, or circle of peers provides motivation, constructive critique, and shared learning experiences. Thus, it gives writers all the necessary initial emotional help to start the writing journey. 
 
-Step 6 is **_allowing space for reflection and independent thinking_**, which is vital for generating the ideas that shape impactful writing. Writing is a cognitive process that requires a calm mind to recall learning or experiences. 
- 
-Ultimately, the most important principle is continuous writing. 
+> Step 6 is **_allowing space for reflection and independent thinking_**, which is vital for generating the ideas that shape impactful writing. Writing is a cognitive process that requires a calm mind to recall learning or experiences. 
+>  
+> Ultimately, the most important principle is continuous writing. 
 
 In conclusion, I encourage students to adopt these practices to significantly enhance their academic writing capabilities that are valuable across disciplines. Implementing these strategies improves writers’ technical proficiency and develops the confidence to communicate complex ideas effectively. 
 For academic writers, the expected outcome is an impactful contribution to society, if not now, then definitely in the future. 
